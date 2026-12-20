@@ -4,7 +4,17 @@
   "private": true,
   "type": "module",
   "description": "Voice operations dashboard and telephony-ready AI agent starter",
-  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
-  "dependencies": {"dotenv": "^16.4.7", "express": "^4.21.2", "twilio": "^5.4.0"},
-  "engines": {"node": ">=20"}
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "twilio": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }
