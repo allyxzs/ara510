@@ -89,6 +89,14 @@ ara-510/
 └── package.json
 ```
 
+## Testes
+
+```bash
+npm test
+```
+
+A suíte (`tests/guards.test.mjs`, Node test runner, sem dependências novas) confere as guardas do servidor: chamadas reais só com `ENABLE_LIVE_CALLS=true` e configuração Twilio completa, `/api/health` expondo apenas booleanos dos provedores (nunca valores de segredo), teto de payload JSON de 1 MB, fala capturada limitada a 500 caracteres, validação de campos obrigatórios com HTTP 400 e `.env` protegido pelo `.gitignore`. CI: o workflow ainda precisa ser adicionado manualmente pela interface do GitHub.
+
 ## Próximas evoluções
 
 1. Conectar conversa em tempo real ao OpenAI Realtime ou ElevenLabs.
